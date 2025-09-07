@@ -1,0 +1,379 @@
+/* components\area\area.css */
+
+.area {
+    padding: 100px 0;
+    background: var(--dark);
+    color: var(--light);
+    position: relative;
+}
+
+.area::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23374151" fill-opacity="0.08"><circle cx="30" cy="30" r="1.5"/></g></svg>') repeat;
+    opacity: 0.4;
+}
+
+.area__header {
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.area__title {
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--light);
+    margin-bottom: 16px;
+    letter-spacing: -1px;
+}
+
+.area__subtitle {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 500;
+}
+
+.area__map {
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.area__map-container {
+    position: relative;
+    height: 500px;
+    width: 100%;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.area__yandex-map {
+    width: 100%;
+    height: 100%;
+}
+
+.area__info {
+    position: relative;
+    z-index: 2;
+}
+
+.area__location {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    margin-bottom: 40px;
+    transition: all 0.3s ease;
+}
+
+.area__location:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(245, 158, 11, 0.3);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.area__location-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--accent), #d97706);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.area__location:hover .area__location-icon {
+    transform: scale(1.05);
+    box-shadow: 0 8px 24px rgba(245, 158, 11, 0.4);
+}
+
+.area__location-icon svg {
+    width: 36px;
+    height: 36px;
+    fill: var(--light);
+}
+
+.area__location-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--light);
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+.area__location:hover .area__location-title {
+    color: var(--accent);
+}
+
+.area__location-desc {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.6;
+    transition: color 0.3s ease;
+}
+
+.area__location:hover .area__location-desc {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.area__features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.area__feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 32px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.area__feature:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(37, 99, 235, 0.3);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.2);
+}
+
+.area__feature-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary), #1d4ed8);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.area__feature:hover .area__feature-icon {
+    transform: scale(1.05);
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.4);
+}
+
+.area__feature-icon svg {
+    width: 28px;
+    height: 28px;
+    fill: var(--light);
+}
+
+.area__feature-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--light);
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+.area__feature:hover .area__feature-title {
+    color: var(--primary);
+}
+
+.area__feature-desc {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.5;
+    transition: color 0.3s ease;
+}
+
+.area__feature:hover .area__feature-desc {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 1024px) {
+    .area {
+        padding: 80px 0;
+    }
+    
+    .area__header {
+        margin-bottom: 50px;
+    }
+    
+    .area__title {
+        font-size: 42px;
+    }
+    
+    .area__subtitle {
+        font-size: 18px;
+    }
+    
+    .area__map {
+        margin-bottom: 50px;
+    }
+    
+    .area__map-container {
+        height: 400px;
+    }
+    
+    .area__location {
+        padding: 32px 24px;
+    }
+    
+    .area__feature {
+        padding: 24px 20px;
+    }
+    
+    .area__features {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .area {
+        padding: 60px 0;
+    }
+    
+    .area__title {
+        font-size: 36px;
+    }
+    
+    .area__subtitle {
+        font-size: 16px;
+    }
+    
+    .area__map {
+        margin-bottom: 40px;
+    }
+    
+    .area__map-container {
+        height: 350px;
+        border-radius: 20px;
+    }
+    
+    .area__location {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 28px 20px;
+    }
+    
+    .area__location-icon {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .area__location-icon svg {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .area__location-title {
+        font-size: 20px;
+    }
+    
+    .area__location-desc {
+        font-size: 15px;
+    }
+    
+    .area__features {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .area__feature {
+        padding: 20px;
+    }
+    
+    .area__feature-icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .area__feature-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+    
+    .area__feature-title {
+        font-size: 16px;
+    }
+    
+    .area__feature-desc {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 640px) {
+    .area {
+        padding: 50px 0;
+    }
+    
+    .area__header {
+        margin-bottom: 40px;
+    }
+    
+    .area__title {
+        font-size: 30px;
+    }
+    
+    .area__map {
+        margin-bottom: 32px;
+    }
+    
+    .area__map-container {
+        height: 300px;
+        border-radius: 16px;
+    }
+    
+    .area__location {
+        padding: 24px 16px;
+        border-radius: 16px;
+    }
+    
+    .area__feature {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+        padding: 18px;
+        border-radius: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .area__title {
+        font-size: 26px;
+    }
+    
+    .area__subtitle {
+        font-size: 15px;
+    }
+    
+    .area__location-title {
+        font-size: 18px;
+    }
+    
+    .area__location-desc {
+        font-size: 14px;
+    }
+    
+    .area__feature-title {
+        font-size: 15px;
+    }
+    
+    .area__feature-desc {
+        font-size: 13px;
+    }
+}

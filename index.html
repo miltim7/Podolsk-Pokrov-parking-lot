@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стоянка Подольск-Покров</title>
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="components/header/header.css">
+    <link rel="stylesheet" href="components/hero/hero.css">
+    <link rel="stylesheet" href="components/advantages/advantages.css">
+    <link rel="stylesheet" href="components/security/security.css">
+    <link rel="stylesheet" href="components/services/services.css">
+    <link rel="stylesheet" href="components/calculator/calculator.css">
+    <link rel="stylesheet" href="components/area/area.css">
+    <link rel="stylesheet" href="components/corporate/corporate.css">
+    <link rel="stylesheet" href="components/reviews/reviews.css">
+    <link rel="stylesheet" href="components/partners/partners.css">
+    <link rel="stylesheet" href="components/footer/footer.css">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <div class="container">
+            <div class="header__wrapper">
+                <div class="header__top">
+                    <div class="header__logo">
+                        <div class="logo">
+                            <div class="logo__icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M7 17C8.10457 17 9 16.1046 9 15C9 13.8954 8.10457 13 7 13C5.89543 13 5 13.8954 5 15C5 16.1046 5.89543 17 7 17Z"
+                                        fill="currentColor" />
+                                    <path
+                                        d="M17 17C18.1046 17 19 16.1046 19 15C19 13.8954 18.1046 13 17 13C15.8954 13 15 13.8954 15 15C15 16.1046 15.8954 17 17 17Z"
+                                        fill="currentColor" />
+                                    <path d="M5 15H2V12L4.41 9.59C4.78 9.22 5.3 9 5.83 9H10V11H6.47L5 12.53V15Z"
+                                        fill="currentColor" />
+                                    <path d="M19 15H22V12L19.59 9.59C19.22 9.22 18.7 9 18.17 9H14V11H17.53L19 12.53V15Z"
+                                        fill="currentColor" />
+                                </svg>
+                            </div>
+                            <span class="logo__text">Стоянка Подольск-Покров</span>
+                        </div>
+                        <div class="status">
+                            <div class="status__dot"></div>
+                            <span class="status__text">Официальная стоянка ответственного хранения</span>
+                        </div>
+                    </div>
+
+                    <div class="header__contact">
+                        <a href="tel:+79100504003" class="phone">
+                            <svg class="phone__icon icon" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z"
+                                    fill="currentColor" />
+                            </svg>
+                            <span class="phone__number">+7 (910) 050-40-03</span>
+                        </a>
+                        <button class="calc-btn">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M19 3H5C3.89 3 3 3.89 3 5V19C3 20.11 3.89 21 5 21H19C20.11 21 21 20.11 21 19V5C21 3.89 20.11 3 19 3ZM19 19H5V5H19V19ZM7 7H17V9H7V7ZM7 11H17V13H7V11ZM7 15H13V17H7V15Z"
+                                    fill="currentColor" />
+                            </svg>
+                            Рассчитать
+                        </button>
+                    </div>
+                </div>
+
+                <div class="header__bottom">
+                    <nav class="nav">
+                        <a href="#advantages" class="nav__item">Преимущества</a>
+                        <a href="#cost" class="nav__item">Стоимость</a>
+                        <a href="#services" class="nav__item">Доп. услуги</a>
+                        <a href="#area" class="nav__item">Площадка</a>
+                        <a href="#reviews" class="nav__item">Отзывы</a>
+                        <a href="#contacts" class="nav__item">Контакты</a>
+                    </nav>
+
+                    <button class="map-btn">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22S19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9S10.62 6.5 12 6.5S14.5 7.62 14.5 9S13.38 11.5 12 11.5Z"
+                                fill="currentColor" />
+                        </svg>
+                        <span class="map-btn__text">Карта</span>
+                    </button>
+                </div>
+
+                <button class="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="mobile-menu">
+                    <nav class="mobile-menu__nav">
+                        <a href="#advantages" class="mobile-menu__item">Преимущества</a>
+                        <a href="#cost" class="mobile-menu__item">Стоимость</a>
+                        <a href="#services" class="mobile-menu__item">Доп. услуги</a>
+                        <a href="#area" class="mobile-menu__item">Площадка</a>
+                        <a href="#reviews" class="mobile-menu__item">Отзывы</a>
+                        <a href="#contacts" class="mobile-menu__item">Контакты</a>
+                    </nav>
+                    <div class="mobile-menu__actions">
+                        <button class="btn btn--primary">Рассчитать стоимость</button>
+                        <button class="btn btn--outline">КП для компаний</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__left">
+                    <h1 class="hero__title">
+                        Стоянка для <span class="highlight">грузовиков<br>и спецтехники</span> в Москве
+                    </h1>
+                    <p class="hero__desc">
+                        Ответственное хранение по договору • Круглосуточная охрана • Сезонное хранение • Дополнительные
+                        услуги
+                    </p>
+
+                    <div class="hero__actions">
+                        <button class="btn btn--primary">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M19 3H5C3.89 3 3 3.89 3 5V19C3 20.11 3.89 21 5 21H19C20.11 21 21 20.11 21 19V5C21 3.89 20.11 3 19 3ZM19 19H5V5H19V19ZM7 7H17V9H7V7ZM7 11H17V13H7V11ZM7 15H13V17H7V15Z"
+                                    fill="currentColor" />
+                            </svg>
+                            Рассчитать стоимость
+                        </button>
+                        <button class="btn btn--outline">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M14 2H6C4.89 2 4 2.89 4 4V20C4 21.11 4.89 22 6 22H18C19.11 22 20 21.11 20 20V8L14 2ZM18 20H6V4H13V9H18V20Z"
+                                    fill="currentColor" />
+                            </svg>
+                            КП для компаний
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero__right">
+                    <div class="hero__offer">
+                        <div class="offer__title">
+                            Спецпредложение для новых клиентов:
+                        </div>
+
+                        <div class="offer__timer">
+                            <div class="timer__label">Акция действует ещё:</div>
+                            <div class="timer__display" id="countdown">1:30:00</div>
+                        </div>
+
+                        <div class="offer__bonus">
+                            Первые 3 дня хранения бесплатно!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <div class="advantages__header">
+                <h2 class="advantages__title">Наши преимущества</h2>
+                <div class="advantages__subtitle">Почему выбирают именно нас</div>
+            </div>
+
+            <div class="advantages__grid">
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M14 2H6C4.89 2 4 2.89 4 4V20C4 21.11 4.89 22 6 22H18C19.11 22 20 21.11 20 20V8L14 2ZM18 20H6V4H13V9H18V20Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="advantage__line"></div>
+                    <h3 class="advantage__title">Хранение по договору</h3>
+                    <p class="advantage__desc">Официальный договор хранения с собственником территории (оплата по
+                        безналичному расчету)</p>
+                </div>
+
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M7 17C8.10457 17 9 16.1046 9 15C9 13.8954 8.10457 13 7 13C5.89543 13 5 13.8954 5 15C5 16.1046 5.89543 17 7 17Z"
+                                fill="currentColor" />
+                            <path
+                                d="M17 17C18.1046 17 19 16.1046 19 15C19 13.8954 18.1046 13 17 13C15.8954 13 15 13.8954 15 15C15 16.1046 15.8954 17 17 17Z"
+                                fill="currentColor" />
+                            <path d="M5 15H2V12L4.41 9.59C4.78 9.22 5.3 9 5.83 9H10V11H6.47L5 12.53V15Z"
+                                fill="currentColor" />
+                            <path d="M19 15H22V12L19.59 9.59C19.22 9.22 18.7 9 18.17 9H14V11H17.53L19 12.53V15Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="advantage__line"></div>
+                    <h3 class="advantage__title">Для любого транспорта</h3>
+                    <p class="advantage__desc">Фуры, грузовики, спецтехника, автобусы, прицепы, полуприцепы - примем
+                        любой транспорт без ограничений по габаритам</p>
+                </div>
+
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 1L3 5V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V5L12 1Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="advantage__line"></div>
+                    <h3 class="advantage__title">Охрана 24/7</h3>
+                    <p class="advantage__desc">Видеонаблюдение по периметру, контролируемый доступ, регулярные обходы
+                        территории</p>
+                </div>
+
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M11.8 10.9C9.53 10.31 8.8 9.7 8.8 8.75C8.8 7.66 9.81 6.9 11.5 6.9C13.28 6.9 13.94 7.75 14 9H16.21C16.14 7.28 15.09 5.7 13 5.19V3H10V5.16C8.06 5.58 6.5 6.84 6.5 8.77C6.5 11.08 8.41 12.23 11.2 12.9C13.7 13.5 14.2 14.38 14.2 15.31C14.2 16 13.71 17.1 11.5 17.1C9.44 17.1 8.63 16.18 8.52 15H6.32C6.44 17.19 8.08 18.42 10 18.83V21H13V18.85C14.95 18.5 16.5 17.35 16.5 15.3C16.5 12.46 14.07 11.5 11.8 10.9Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="advantage__line"></div>
+                    <h3 class="advantage__title">Гибкие условия</h3>
+                    <p class="advantage__desc">Скидки: От 30 дней — 10% от стоимости. Индивидуальный подход к каждому
+                        клиенту</p>
+                </div>
+
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M19 3H15C14.45 3 14 2.55 14 2S13.55 1 13 1H11C10.45 1 10 1.45 10 2S9.55 3 9 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM19 19H5V7H19V19Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="advantage__line"></div>
+                    <h3 class="advantage__title">Сезонные услуги</h3>
+                    <p class="advantage__desc">Предсезонная подготовка техники, антикоррозийная обработка, предпродажная
+                        подготовка, мойка, химчистка, ремонт</p>
+                </div>
+
+                <div class="advantage">
+                    <div class="advantage__icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22S19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9S10.62 6.5 12 6.5S14.5 7.62 14.5 9S13.38 11.5 12 11.5Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="advantage__line"></div>
+                    <h3 class="advantage__title">Удобный подъезд</h3>
+                    <p class="advantage__desc">Прямой выезд на Симферопольское шоссе. Доступ для большегрузов в любое
+                        время суток</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="security" id="security">
+        <div class="container">
+            <div class="security__header">
+                <h2 class="security__title">Гарантии безопасности</h2>
+                <div class="security__subtitle">Ваш транспорт под надежной защитой</div>
+            </div>
+
+            <div class="security__content">
+                <div class="security__main">
+                    <div class="security__card security__card--large">
+                        <div class="security__card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="security__card-title">Юридическая чистота</h3>
+                        <p class="security__card-desc">Все договоры составляются с учетом действующего законодательства.
+                            Полный пакет документов для бухгалтерии.</p>
+                    </div>
+
+                    <div class="security__card security__card--large">
+                        <div class="security__card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z"
+                                    stroke="currentColor" stroke-width="2" />
+                                <path
+                                    d="M2.45801 12C3.73228 7.94288 7.52257 5 12.0002 5C16.4778 5 20.2681 7.94288 21.5424 12C20.2681 16.0571 16.4778 19 12.0002 19C7.52257 19 3.73228 16.0571 2.45801 12Z"
+                                    stroke="currentColor" stroke-width="2" />
+                            </svg>
+                        </div>
+                        <h3 class="security__card-title">Контроль 24/7</h3>
+                        <p class="security__card-desc">Система видеонаблюдения с записью и хранением данных. Доступ к
+                            просмотру онлайн по запросу.</p>
+                    </div>
+                </div>
+
+                <div class="security__documents">
+                    <div class="security__docs-title">Официальные документы</div>
+                    <div class="security__docs-grid">
+                        <div class="security__doc">
+                            <div class="security__doc-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M14 2H6C4.89 2 4 2.89 4 4V20C4 21.11 4.89 22 6 22H18C19.11 22 20 21.11 20 20V8L14 2Z"
+                                        fill="currentColor" />
+                                </svg>
+                            </div>
+                            <span class="security__doc-name">Договор субаренды</span>
+                        </div>
+
+                        <div class="security__doc">
+                            <div class="security__doc-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 1L3 5V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V5L12 1Z"
+                                        fill="currentColor" />
+                                </svg>
+                            </div>
+                            <span class="security__doc-name">Лицензия на охрану</span>
+                        </div>
+
+                        <div class="security__doc">
+                            <div class="security__doc-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M19 3H15C14.45 3 14 2.55 14 2S13.55 1 13 1H11C10.45 1 10 1.45 10 2S9.55 3 9 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3Z"
+                                        fill="currentColor" />
+                                </svg>
+                            </div>
+                            <span class="security__doc-name">Страховой полис</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <div class="services__header">
+                <h2 class="services__title">Дополнительные услуги</h2>
+                <div class="services__subtitle">Полный спектр услуг для вашего транспорта</div>
+            </div>
+
+            <div class="services__grid">
+                <div class="service">
+                    <div class="service__image">
+                        <img src="assets/images/preprodajnaya-podgotovka.jpg" alt="Предпродажная подготовка"
+                            class="service__img">
+                        <div class="service__overlay"></div>
+                    </div>
+                    <div class="service__content">
+                        <h3 class="service__title">Предпродажная подготовка</h3>
+                        <p class="service__desc">Комплексная подготовка техники к продаже: диагностика, косметический
+                            ремонт, оформление документации</p>
+                        <div class="service__price">от 5 000 ₽</div>
+                    </div>
+                </div>
+
+                <div class="service">
+                    <div class="service__image">
+                        <img src="assets/images/moyka.jpg" alt="Мойка грузовиков" class="service__img">
+                        <div class="service__overlay"></div>
+                    </div>
+                    <div class="service__content">
+                        <h3 class="service__title">Мойка грузовиков</h3>
+                        <p class="service__desc">Комплексная мойка грузового транспорта с использованием
+                            профессионального оборудования</p>
+                        <div class="service__price">от 3 500 ₽</div>
+                    </div>
+                </div>
+
+                <div class="service">
+                    <div class="service__image">
+                        <img src="assets/images/ximchistka.jpg" alt="Химчистка салона" class="service__img">
+                        <div class="service__overlay"></div>
+                    </div>
+                    <div class="service__content">
+                        <h3 class="service__title">Химчистка салона</h3>
+                        <p class="service__desc">Глубокая очистка салона, удаление сложных загрязнений, обработка тканей
+                            и кожи</p>
+                        <div class="service__price">от 2 500 ₽</div>
+                    </div>
+                </div>
+
+                <div class="service">
+                    <div class="service__image">
+                        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=400&h=200&fit=crop&crop=center"
+                            alt="Ремонт техники" class="service__img">
+                        <div class="service__overlay"></div>
+                    </div>
+                    <div class="service__content">
+                        <h3 class="service__title">Ремонт техники</h3>
+                        <p class="service__desc">Профессиональный ремонт двигателей, ходовой, электроники и других
+                            систем</p>
+                        <div class="service__price">от 1 500 ₽</div>
+                    </div>
+                </div>
+
+                <div class="service">
+                    <div class="service__image">
+                        <img src="assets/images/zaradka.jpg" alt="Зарядка электромобилей" class="service__img">
+                        <div class="service__overlay"></div>
+                    </div>
+                    <div class="service__content">
+                        <h3 class="service__title">Зарядка электромобилей</h3>
+                        <p class="service__desc">Быстрая зарядка электромобилей на современных станциях постоянного тока
+                        </p>
+                        <div class="service__price">от 300 ₽/час</div>
+                    </div>
+                </div>
+
+                <div class="service">
+                    <div class="service__image">
+                        <img src="assets/images/pokaz-texniki.jpg" alt="Показ техники с механиком" class="service__img">
+                        <div class="service__overlay"></div>
+                    </div>
+                    <div class="service__content">
+                        <h3 class="service__title">Показ техники с механиком</h3>
+                        <p class="service__desc">Профессиональный показ техники покупателям с техническим специалистом
+                        </p>
+                        <div class="service__price">1 500 ₽/час</div>
+                    </div>
+                </div>
+
+                <div class="service">
+                    <div class="service__image">
+                        <img src="assets/images/zaradka-akkam.png" alt="Зарядка аккумуляторов" class="service__img">
+                        <div class="service__overlay"></div>
+                    </div>
+                    <div class="service__content">
+                        <h3 class="service__title">Зарядка аккумуляторов</h3>
+                        <p class="service__desc">Профилактическая зарядка АКБ для поддержания работоспособности</p>
+                        <div class="service__price">500 ₽/мес</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="calculator" id="cost">
+        <div class="container">
+            <div class="calculator__header">
+                <h2 class="calculator__title">Рассчитайте стоимость хранения</h2>
+                <div class="calculator__subtitle">Узнайте точную стоимость прямо сейчас</div>
+            </div>
+
+            <div class="calculator__content">
+                <form class="calculator__form" id="calculatorForm">
+                    <div class="calculator__left">
+                        <div class="calculator__field">
+                            <label class="calculator__label">Тип транспорта</label>
+                            <select class="calculator__select" id="vehicleType">
+                                <option value="passenger" data-price="150">Легковой автомобиль</option>
+                                <option value="light" data-price="249">Легкий коммерческий транспорт</option>
+                                <option value="trailer" data-price="399">Прицепы, полуприцепы</option>
+                                <option value="truck" data-price="350" selected>Грузовой автомобиль</option>
+                                <option value="special" data-price="350">Спецтехника, автобусы, негабарит</option>
+                            </select>
+                        </div>
+
+                        <div class="calculator__field">
+                            <label class="calculator__label">Срок хранения (дни)</label>
+                            <div class="calculator__slider">
+                                <input type="range" class="calculator__range" id="storageDays" min="1" max="365"
+                                    value="7">
+                                <div class="calculator__range-value"><span id="daysValue">7</span> дней</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calculator__right">
+                        <div class="calculator__field">
+                            <label class="calculator__label">Дополнительные услуги:</label>
+                            <div class="calculator__services">
+                                <label class="calculator__service">
+                                    <input type="checkbox" class="calculator__checkbox" data-price="1200">
+                                    <span class="calculator__service-name">Мойка транспорта</span>
+                                    <span class="calculator__service-price">1 200 ₽</span>
+                                </label>
+
+                                <label class="calculator__service">
+                                    <input type="checkbox" class="calculator__checkbox" data-price="500">
+                                    <span class="calculator__service-name">Зарядка аккумулятора</span>
+                                    <span class="calculator__service-price">500 ₽</span>
+                                </label>
+
+                                <label class="calculator__service">
+                                    <input type="checkbox" class="calculator__checkbox" data-price="5000">
+                                    <span class="calculator__service-name">Предпродажная подготовка</span>
+                                    <span class="calculator__service-price">5 000 ₽</span>
+                                </label>
+
+                                <label class="calculator__service">
+                                    <input type="checkbox" class="calculator__checkbox" data-price="2500">
+                                    <span class="calculator__service-name">Химчистка салона</span>
+                                    <span class="calculator__service-price">2 500 ₽</span>
+                                </label>
+
+                                <label class="calculator__service">
+                                    <input type="checkbox" class="calculator__checkbox" data-price="1500">
+                                    <span class="calculator__service-name">Ремонт техники</span>
+                                    <span class="calculator__service-price">1 500 ₽</span>
+                                </label>
+
+                                <label class="calculator__service">
+                                    <input type="checkbox" class="calculator__checkbox" data-price="300">
+                                    <span class="calculator__service-name">Зарядка электромобиля</span>
+                                    <span class="calculator__service-price">300 ₽/час</span>
+                                </label>
+
+                                <label class="calculator__service">
+                                    <input type="checkbox" class="calculator__checkbox" data-price="1500">
+                                    <span class="calculator__service-name">Показ техники с механиком</span>
+                                    <span class="calculator__service-price">1 500 ₽/час</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="calculator__info">
+                        <div class="calculator__discount"><strong>Скидки:</strong> От 30 дней — 10%</div>
+                        <div class="calculator__corporate"><strong>Для компаний:</strong> специальные тарифы при
+                            хранении 5+ единиц техники</div>
+                    </div>
+
+                    <div class="calculator__total">
+                        <div class="calculator__total-label">Итого:</div>
+                        <div class="calculator__total-price" id="totalPrice">2 450 ₽</div>
+                    </div>
+
+                    <label class="calculator__agreement">
+                        <input type="checkbox" class="calculator__agreement-checkbox" required>
+                        <span class="calculator__agreement-text">
+                            Я подтверждаю ознакомление и даю согласие на обработку моих персональных данных в порядке и
+                            на условиях, указанных в
+                            <a href="privacy-policy.html" class="calculator__agreement-link">Политике конфиденциальности</a>
+                        </span>
+                    </label>
+
+                    <button type="submit" class="calculator__submit">Забронировать место</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="corporate" id="corporate">
+        <div class="container">
+            <div class="corporate__header">
+                <h2 class="corporate__title">Корпоративным клиентам</h2>
+                <div class="corporate__subtitle">Специальные условия для лизинговых и логистических компаний</div>
+            </div>
+
+            <div class="corporate__content">
+                <div class="corporate__features">
+                    <div class="corporate__feature">
+                        <div class="corporate__feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M3 10H21M7 15H10M17 4V2M17 4V6M17 4H15M17 4H19M3 6V18C3 19.1046 3.89543 20 5 20H19C20.1046 20 21 19.1046 21 18V6C21 4.89543 20.1046 4 19 4H5C3.89543 4 3 4.89543 3 6Z"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="corporate__feature-title">Безналичный расчет</h3>
+                        <p class="corporate__feature-desc">Работаем с НДС и без НДС</p>
+                    </div>
+
+                    <div class="corporate__feature">
+                        <div class="corporate__feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.8 10.9C9.53 10.31 8.8 9.7 8.8 8.75C8.8 7.66 9.81 6.9 11.5 6.9C13.28 6.9 13.94 7.75 14 9H16.21C16.14 7.28 15.09 5.7 13 5.19V3H10V5.16C8.06 5.58 6.5 6.84 6.5 8.77C6.5 11.08 8.41 12.23 11.2 12.9C13.7 13.5 14.2 14.38 14.2 15.31C14.2 16 13.71 17.1 11.5 17.1C9.44 17.1 8.63 16.18 8.52 15H6.32C6.44 17.19 8.08 18.42 10 18.83V21H13V18.85C14.95 18.5 16.5 17.35 16.5 15.3C16.5 12.46 14.07 11.5 11.8 10.9Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <h3 class="corporate__feature-title">Оптовые тарифы</h3>
+                        <p class="corporate__feature-desc">Скидки: От 30 дней — 10%</p>
+                    </div>
+
+                    <div class="corporate__feature">
+                        <div class="corporate__feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M14 2H6C4.89 2 4 2.89 4 4V20C4 21.11 4.89 22 6 22H18C19.11 22 20 21.11 20 20V8L14 2ZM18 20H6V4H13V9H18V20Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <h3 class="corporate__feature-title">Долгосрочные контракты</h3>
+                        <p class="corporate__feature-desc">Гибкие условия для постоянных партнеров</p>
+                    </div>
+                </div>
+
+                <div class="corporate__form-wrapper">
+                    <div class="corporate__form-container">
+                        <h3 class="corporate__form-title">Запросить коммерческое предложение</h3>
+                        <p class="corporate__form-subtitle">Отправьте запрос для получения персональных условий</p>
+
+                        <form class="corporate__form" id="corporateForm">
+                            <input type="text" class="corporate__input" placeholder="Название компании *" required>
+                            <input type="tel" class="corporate__input" placeholder="Телефон для связи *" required>
+                            <input type="email" class="corporate__input" placeholder="Электронная почта *" required>
+                            <textarea class="corporate__textarea" placeholder="Какая техника и на какой срок? *"
+                                required></textarea>
+
+                            <label class="corporate__agreement">
+                                <input type="checkbox" class="corporate__agreement-checkbox" required>
+                                <span class="corporate__agreement-text">
+                                    Я подтверждаю ознакомление и даю согласие на обработку персональных данных в порядке
+                                    и на условиях, указанных в
+                                    <a href="privacy-policy.html" class="corporate__agreement-link">Политике конфиденциальности</a>
+                                </span>
+                            </label>
+
+                            <button type="submit" class="corporate__submit">Получить КП</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="area" id="area">
+        <div class="container">
+            <div class="area__header">
+                <h2 class="area__title">Наша площадка</h2>
+                <div class="area__subtitle">Удобное расположение с прямым выездом на трассу</div>
+            </div>
+
+            <div class="area__map">
+                <div class="area__map-container">
+                    <div id="yandex-map" class="area__yandex-map"></div>
+                </div>
+            </div>
+
+            <div class="area__info">
+                <div class="area__location">
+                    <div class="area__location-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22S19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9S10.62 6.5 12 6.5S14.5 7.62 14.5 9S13.38 11.5 12 11.5Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="area__location-info">
+                        <h3 class="area__location-title">Москва, село Покров, 150Б, стр. 1</h3>
+                        <p class="area__location-desc">Прямой выезд на Симферопольское шоссе. Доступ для большегрузов в
+                            любое время суток</p>
+                    </div>
+                </div>
+
+                <div class="area__features">
+                    <div class="area__feature">
+                        <div class="area__feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor" />
+                                <path d="M2 17L12 22L22 17" fill="currentColor" />
+                                <path d="M2 12L12 17L22 12" fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div class="area__feature-info">
+                            <h4 class="area__feature-title">Большая территория</h4>
+                            <p class="area__feature-desc">Более 2 гектаров охраняемой территории</p>
+                        </div>
+                    </div>
+
+                    <div class="area__feature">
+                        <div class="area__feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M7 17C8.10457 17 9 16.1046 9 15C9 13.8954 8.10457 13 7 13C5.89543 13 5 13.8954 5 15C5 16.1046 5.89543 17 7 17Z"
+                                    fill="currentColor" />
+                                <path
+                                    d="M17 17C18.1046 17 19 16.1046 19 15C19 13.8954 18.1046 13 17 13C15.8954 13 15 13.8954 15 15C15 16.1046 15.8954 17 17 17Z"
+                                    fill="currentColor" />
+                                <path d="M5 15H2V12L4.41 9.59C4.78 9.22 5.3 9 5.83 9H10V11H6.47L5 12.53V15Z"
+                                    fill="currentColor" />
+                                <path d="M19 15H22V12L19.59 9.59C19.22 9.22 18.7 9 18.17 9H14V11H17.53L19 12.53V15Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div class="area__feature-info">
+                            <h4 class="area__feature-title">Для крупногабаритной техники</h4>
+                            <p class="area__feature-desc">Принимаем транспорт любых размеров</p>
+                        </div>
+                    </div>
+
+                    <div class="area__feature">
+                        <div class="area__feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 1L3 5V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V5L12 1Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div class="area__feature-info">
+                            <h4 class="area__feature-title">Круглосуточная охрана</h4>
+                            <p class="area__feature-desc">Видеонаблюдение и контролируемый доступ</p>
+                        </div>
+                    </div>
+
+                    <div class="area__feature">
+                        <div class="area__feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div class="area__feature-info">
+                            <h4 class="area__feature-title">Круглосуточный доступ</h4>
+                            <p class="area__feature-desc">Возможность забрать технику в любое время</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="reviews__header">
+                <h2 class="reviews__title">Отзывы наших клиентов</h2>
+                <div class="reviews__subtitle">Что говорят о нас наши партнеры</div>
+            </div>
+
+            <div class="reviews__grid">
+                <div class="review">
+                    <div class="review__author">
+                        <div class="review__name">Олег Грузовиков</div>
+                        <div class="review__company">Грузоперевозки СтарТранс</div>
+                    </div>
+                    <blockquote class="review__text">
+                        Хранил фуру 3 месяца пока был в командировке. Вернулся - техника в идеальном состоянии, даже
+                        аккумулятор подзарядили. Отличная стоянка для коммерческого транспорта!
+                    </blockquote>
+                    <div class="review__rating">
+                        <span class="review__stars">★★★★★</span>
+                    </div>
+                </div>
+
+                <div class="review">
+                    <div class="review__author">
+                        <div class="review__name">Марина Спецтехника</div>
+                        <div class="review__company">СпецТехСервис</div>
+                    </div>
+                    <blockquote class="review__text">
+                        Оставила экскаватор на зимнее хранение. Удобный подъезд, охраняемая территория, техника под
+                        навесом. По весне завел с пол-оборота. Теперь только сюда!
+                    </blockquote>
+                    <div class="review__rating">
+                        <span class="review__stars">★★★★★</span>
+                    </div>
+                </div>
+
+                <div class="review">
+                    <div class="review__author">
+                        <div class="review__name">Антон Логист</div>
+                        <div class="review__company">АгроТрансЛогистика</div>
+                    </div>
+                    <blockquote class="review__text">
+                        Пользуюсь для хранения коммерческого транспорта между рейсами. Отличное соотношение
+                        цена/качество. Водители отмечают удобное расположение и безопасность.
+                    </blockquote>
+                    <div class="review__rating">
+                        <span class="review__stars">★★★★★</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners" id="partners">
+        <div class="container">
+            <div class="partners__header">
+                <h2 class="partners__title">Нам доверяют</h2>
+                <div class="partners__subtitle">Крупные компании выбирают нашу стоянку</div>
+            </div>
+
+            <div class="partners__grid">
+                <div class="partner">
+                    <img src="assets/images/startrans.png" alt="СтарТранс" class="partner__logo">
+                </div>
+                <div class="partner">
+                    <img src="assets/images/agroholding.png" alt="АгроХолдинг" class="partner__logo">
+                </div>
+                <div class="partner">
+                    <img src="assets/images/spectehservis.png" alt="СпецТехСервис" class="partner__logo">
+                </div>
+                <div class="partner">
+                    <img src="assets/images/translogistic.png" alt="ТрансЛогистика" class="partner__logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__main">
+                    <div class="footer__company">
+                        <div class="footer__logo">
+                            <div class="logo">
+                                <div class="logo__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 17C8.10457 17 9 16.1046 9 15C9 13.8954 8.10457 13 7 13C5.89543 13 5 13.8954 5 15C5 16.1046 5.89543 17 7 17Z"
+                                            fill="currentColor" />
+                                        <path
+                                            d="M17 17C18.1046 17 19 16.1046 19 15C19 13.8954 18.1046 13 17 13C15.8954 13 15 13.8954 15 15C15 16.1046 15.8954 17 17 17Z"
+                                            fill="currentColor" />
+                                        <path d="M5 15H2V12L4.41 9.59C4.78 9.22 5.3 9 5.83 9H10V11H6.47L5 12.53V15Z"
+                                            fill="currentColor" />
+                                        <path d="M19 15H22V12L19.59 9.59C19.22 9.22 18.7 9 18.17 9H14V11H17.53L19 12.53V15Z"
+                                            fill="currentColor" />
+                                    </svg>
+                                </div>
+                                <span class="logo__text">Стоянка Подольск-Покров</span>
+                            </div>
+                        </div>
+                        <p class="footer__description">
+                            Официальная стоянка ответственного хранения для коммерческого транспорта в Москве
+                        </p>
+                    </div>
+
+                    <div class="footer__contacts">
+                        <h3 class="footer__title">Контакты</h3>
+                        <div class="footer__contact-list">
+                            <div class="footer__contact">
+                                <svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22S19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9S10.62 6.5 12 6.5S14.5 7.62 14.5 9S13.38 11.5 12 11.5Z"
+                                        fill="currentColor" />
+                                </svg>
+                                <span>Москва, село Покров, 150Б, стр. 1</span>
+                            </div>
+                            <div class="footer__contact">
+                                <svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z"
+                                        fill="currentColor" />
+                                </svg>
+                                <a href="tel:+79100504003">+7 (910) 050-40-03</a>
+                            </div>
+                            <div class="footer__contact">
+                                <svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"
+                                        fill="currentColor" />
+                                </svg>
+                                <a href="mailto:ppstop@bk.ru">ppstop@bk.ru</a>
+                            </div>
+                            <div class="footer__contact">
+                                <svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z"
+                                        fill="currentColor" />
+                                </svg>
+                                <span>Круглосуточный прием техники</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="footer__services">
+                        <h3 class="footer__title">Услуги</h3>
+                        <ul class="footer__service-list">
+                            <li><a href="#services">Хранение грузовиков</a></li>
+                            <li><a href="#services">Хранение спецтехники</a></li>
+                            <li><a href="#services">Зимнее хранение</a></li>
+                            <li><a href="#services">Дополнительные услуги</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer__requisites">
+                    <h4 class="footer__requisites-title">Реквизиты для юрлиц:</h4>
+                    <p class="footer__requisites-text">
+                        ИП Орловский А. А., ИНН 246013378666, ОГРНИП 324774600848697<br>
+                        Банк: ФИЛИАЛ "ЦЕНТРАЛЬНЫЙ" БАНКА ВТБ (ПАО), р/с 40802810025620001690, к/с 30101810145250000411, БИК 044525411
+                    </p>
+                </div>
+
+                <div class="footer__bottom">
+                    <div class="footer__copyright">
+                        © 2024 Стоянка Подольск-Покров. Официальная стоянка ответственного хранения. Все права защищены
+                    </div>
+                    <div class="footer__links">
+                        <a href="privacy-policy.html" class="footer__link">Политика конфиденциальности</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=ВАШ_API_КЛЮЧ&lang=ru_RU" type="text/javascript"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
